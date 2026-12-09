@@ -18,6 +18,13 @@ import { createApp } from 'vue'
 
 // 第2讲：Vue模板语法
 
-import TemplateApp from './demo/第2讲：Vue模板语法/1.指令语法.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/1.指令语法.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/2.计算属性.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/3.条件渲染.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/4.列表渲染-数组.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/5.列表渲染-对象.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/6.事件处理.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/7.条件与循环.vue'
+import TemplateApp from './demo/第2讲：Vue模板语法/8.表单绑定.vue'
 
 createApp(TemplateApp).mount('#app')
