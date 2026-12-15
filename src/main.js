@@ -2,9 +2,9 @@ import { createApp } from 'vue'
 
 // Vue + Vite 项目示例
 
-// import './assets/main.css'
-// import App from './App.vue'
-// createApp(App).mount('#app')
+import './assets/main.css'
+import App from './App.vue'
+createApp(App).mount('#app')
 
 // 第1讲：Vue概述
 
@@ -13,6 +13,8 @@ import { createApp } from 'vue'
 // import IntroductionApp from './demo/第1讲：Vue概述/2.CompositionAPI.vue'
 // import IntroductionApp from './demo/第1讲：Vue概述/3.ReuseOptionsAPI.vue'
 // import IntroductionApp from './demo/第1讲：Vue概述/3.ReuseCompositionAPI.vue'
+
+// import IntroductionApp from './demo/第1讲：Vue概述/0.1.1.练习-声明式渲染.vue'
 
 // createApp(IntroductionApp).mount('#app')
 
@@ -25,6 +27,11 @@ import { createApp } from 'vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/5.列表渲染-对象.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/6.事件处理.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/7.条件与循环.vue'
-import TemplateApp from './demo/第2讲：Vue模板语法/8.表单绑定.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/8.表单绑定.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/9.侦听器.vue'
 
-createApp(TemplateApp).mount('#app')
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.1.1.练习-属性绑定.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.6.1.练习-事件监听.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.8.1.练习-表单绑定.vue'
+
+// createApp(TemplateApp).mount('#app')
