@@ -45,5 +45,6 @@ createApp(App).mount('#app')
 // import ComponentApp from './demo/第3讲：Vue组件/1.组件概念.vue'
 // import ComponentApp from './demo/第3讲：Vue组件/2.传递数据.vue'
 // import ComponentApp from './demo/第3讲：Vue组件/3.监听事件.vue'
+// import ComponentApp from './demo/第3讲：Vue组件/4.传递模板内容.vue'
 
 // createApp(ComponentApp).mount('#app')
