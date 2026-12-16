@@ -29,9 +29,13 @@ createApp(App).mount('#app')
 // import TemplateApp from './demo/第2讲：Vue模板语法/7.条件与循环.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/8.表单绑定.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/9.侦听器.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/10.模板引用.vue'
 
 // import TemplateApp from './demo/第2讲：Vue模板语法/0.1.1.练习-属性绑定.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.4.1.练习-列表渲染.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/0.6.1.练习-事件监听.vue'
 // import TemplateApp from './demo/第2讲：Vue模板语法/0.8.1.练习-表单绑定.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.9.1.练习-侦听器.vue'
+// import TemplateApp from './demo/第2讲：Vue模板语法/0.10.1.练习-模板引用.vue'
 
 // createApp(TemplateApp).mount('#app')
