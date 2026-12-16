@@ -39,3 +39,11 @@ createApp(App).mount('#app')
 // import TemplateApp from './demo/第2讲：Vue模板语法/0.10.1.练习-模板引用.vue'
 
 // createApp(TemplateApp).mount('#app')
+
+// 第3讲：Vue组件
+
+// import ComponentApp from './demo/第3讲：Vue组件/1.组件概念.vue'
+// import ComponentApp from './demo/第3讲：Vue组件/2.传递数据.vue'
+// import ComponentApp from './demo/第3讲：Vue组件/3.监听事件.vue'
+
+// createApp(ComponentApp).mount('#app')
